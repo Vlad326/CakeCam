@@ -1,0 +1,295 @@
+{
+  "version": 2,
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "scene_order": [
+    {
+      "name": "AICam_0"
+    },
+    {
+      "name": "AICam_1"
+    },
+    {
+      "name": "AICam_2"
+    }
+  ],
+  "groups": [],
+  "transitions": [],
+  "canvases": [],
+  "name": "CakeCam Demo",
+  "current_scene": "AICam_0",
+  "current_program_scene": "AICam_0",
+  "current_transition": "Cut",
+  "transition_duration": 300,
+  "sources": [
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_0",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "AICam_0 text",
+            "source_uuid": "dddb659b-9695-4e00-b707-3bef8e5a3743",
+            "visible": true,
+            "locked": false,
+            "rot": 0.0,
+            "scale_ref": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "align": 0,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 960.0,
+              "y": 540.0
+            },
+            "pos_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "scale_rel": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "bounds": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "bounds_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "enabled": true,
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+      "uuid": "2c25f24f-bf44-41d7-9819-2d60d3a596a8"
+    },
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_0 text",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "AICam_0",
+        "font": {
+          "face": "Arial",
+          "style": "Bold",
+          "size": 160,
+          "flags": 1
+        },
+        "align": "center",
+        "valign": "center"
+      },
+      "enabled": true,
+      "uuid": "dddb659b-9695-4e00-b707-3bef8e5a3743"
+    },
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_1",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "AICam_1 text",
+            "source_uuid": "cefa34b8-10f1-4188-a477-3e8b99c8b4b7",
+            "visible": true,
+            "locked": false,
+            "rot": 0.0,
+            "scale_ref": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "align": 0,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 960.0,
+              "y": 540.0
+            },
+            "pos_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "scale_rel": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "bounds": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "bounds_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "enabled": true,
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+      "uuid": "e39a6b8b-47a5-4da3-aa7f-e638cc19d629"
+    },
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_1 text",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "AICam_1",
+        "font": {
+          "face": "Arial",
+          "style": "Bold",
+          "size": 160,
+          "flags": 1
+        },
+        "align": "center",
+        "valign": "center"
+      },
+      "enabled": true,
+      "uuid": "cefa34b8-10f1-4188-a477-3e8b99c8b4b7"
+    },
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_2",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "AICam_2 text",
+            "source_uuid": "539b3330-7547-481a-90cc-cc10e89668e8",
+            "visible": true,
+            "locked": false,
+            "rot": 0.0,
+            "scale_ref": {
+              "x": 1920.0,
+              "y": 1080.0
+            },
+            "align": 0,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "pos": {
+              "x": 960.0,
+              "y": 540.0
+            },
+            "pos_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "scale_rel": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "bounds": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "bounds_rel": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "enabled": true,
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+      "uuid": "858918ea-2c27-4a30-80b6-85cfb11c8d4c"
+    },
+    {
+      "prev_ver": 536870916,
+      "name": "AICam_2 text",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "AICam_2",
+        "font": {
+          "face": "Arial",
+          "style": "Bold",
+          "size": 160,
+          "flags": 1
+        },
+        "align": "center",
+        "valign": "center"
+      },
+      "enabled": true,
+      "uuid": "539b3330-7547-481a-90cc-cc10e89668e8"
+    }
+  ]
+}
