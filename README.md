@@ -8,6 +8,10 @@ SPDX-License-Identifier: Apache-2.0
   <img width="80%" alt="CakeCam" src="docs/banner-light.png#gh-light-mode-only" />
 </p>
 
+<p align="center">
+  <strong>English</strong> · <a href="README_RU.md" lang="ru">Русский</a>
+</p>
+
 CakeCam uses YOLO to track robots from above and switches OBS to the camera
 covering the action.
 

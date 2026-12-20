@@ -1,5 +1,7 @@
 # CakeCam Architecture
 
+**English** · [Русский](ARCHITECTURE_RU.md)
+
 ## Overview
 
 CakeCam watches a robot fight through an overhead camera. When the robots
