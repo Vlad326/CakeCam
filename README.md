@@ -4,7 +4,7 @@ SPDX-License-Identifier: Apache-2.0
 -->
 
 <p align="center">
-  <img width="80%" alt="CakeCam" src="docs/banner.png#gh-dark-mode-only" />
+  <img width="80%" alt="CakeCam" src="docs/banner-dark.png#gh-dark-mode-only" />
   <img width="80%" alt="CakeCam" src="docs/banner-light.png#gh-light-mode-only" />
 </p>
 
