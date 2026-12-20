@@ -1,0 +1,10 @@
+# Copyright 2026 Vlad Kolmogorov
+# SPDX-License-Identifier: Apache-2.0
+
+# YOLO detector (optional). Tested on Windows with CUDA 12.8.
+# .pt -> torch (CUDA build) + ultralytics; .onnx -> openvino (CPU)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+ultralytics==8.4.127
+openvino==2026.5.0

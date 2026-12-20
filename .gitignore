@@ -1,0 +1,21 @@
+# Copyright 2026 Vlad Kolmogorov
+# SPDX-License-Identifier: Apache-2.0
+
+# CakeCam
+config.ini
+imgui_layout.ini
+Recordings/
+*.log
+
+# Python and tests
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Build output
+build/
+dist/
+
+# Editors
+.idea/
+.vscode/

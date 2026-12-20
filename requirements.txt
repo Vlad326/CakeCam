@@ -1,0 +1,8 @@
+# Copyright 2026 Vlad Kolmogorov
+# SPDX-License-Identifier: Apache-2.0
+
+# CakeCam: GUI and video capture (Python 3.11, tested on 3.11.9)
+imgui-bundle==1.93.0
+opencv-python==5.0.0.93
+numpy==2.4.6
+av==18.0.0
