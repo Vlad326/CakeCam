@@ -1,6 +1,6 @@
 # CakeCam Architecture
 
-**English** · [Русский](ARCHITECTURE_RU.md)
+**English** | [Русский](ARCHITECTURE_RU.md)
 
 ## Overview
 

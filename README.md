@@ -9,7 +9,7 @@ SPDX-License-Identifier: Apache-2.0
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README_RU.md" lang="ru">Русский</a>
+  <strong>English</strong> | <a href="README_RU.md" lang="ru">Русский</a>
 </p>
 
 CakeCam uses YOLO to track robots from above and switches OBS to the camera

@@ -9,7 +9,7 @@ SPDX-License-Identifier: Apache-2.0
 </p>
 
 <p align="center">
-  <a href="README.md" lang="en">English</a> · <strong>Русский</strong>
+  <a href="README.md" lang="en">English</a> | <strong>Русский</strong>
 </p>
 
 CakeCam с помощью YOLO следит за роботами с верхней камеры и автоматически
