@@ -127,4 +127,3 @@ The CPU Only application uses [GPL v3](licenses/GPL-3.0.txt) and Full uses
 [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 © 2026 Vlad Kolmogorov ([Vlad326](https://github.com/Vlad326)).
-
